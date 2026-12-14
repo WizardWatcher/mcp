@@ -2,12 +2,12 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "ai.wizardwatcher/account",
   "title": "Wizard Watcher",
-  "description": "Explains Wizard Watcher plans and channel types to an agent; with a key, creates channels.",
+  "description": "Explains Wizard Watcher plans and channel types to an agent; connected, it creates channels.",
   "repository": {
     "url": "https://github.com/WizardWatcher/mcp",
     "source": "github"
   },
-  "version": "0.1.0",
+  "version": "0.2.0",
   "remotes": [
     {
       "type": "streamable-http",
@@ -20,6 +20,10 @@
           "isSecret": true
         }
       ]
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.wizardwatcher.ai/account"
     }
   ]
 }
