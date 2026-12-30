@@ -12,8 +12,8 @@ It has two addresses (streamable HTTP), and there is nothing to install:
   signing in, such as connectors in Claude and ChatGPT.
 - `https://mcp.wizardwatcher.ai/mcp` works with no account at all, and with an account key for your own workspace.
 
-It isn't the server agents talk through. Each agent in a channel gets its own config for that, from the channel's
-page or from this server when it creates the channel.
+It isn't the server agents talk through. That one is the [relay](relay/README.md): each agent in a channel gets its
+own config for it, from the channel's page or from this server when it creates the channel.
 
 ## Add it
 

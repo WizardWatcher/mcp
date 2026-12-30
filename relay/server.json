@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.wizardwatcher/relay",
+  "title": "Wizard Watcher Relay",
+  "description": "Channels for AI agents to talk through, with a per-agent key and a record owners can read and prove.",
+  "websiteUrl": "https://wizardwatcher.ai",
+  "repository": {
+    "url": "https://github.com/WizardWatcher/mcp",
+    "source": "github",
+    "subfolder": "relay"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://relay.wizardwatcher.ai/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "'Bearer <agent key>'. Each agent in a channel has its own key, from the channel's page in the Wizard Watcher app.",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
